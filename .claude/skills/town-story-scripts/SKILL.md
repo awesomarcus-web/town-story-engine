@@ -103,6 +103,17 @@ For 30-60 s: one world example, no helper montage, reveal optional. Keep the hoo
 - End on the last word. No moral, no "follow for more".
 - Original characters and stories only. Never copy another creator's script, names or channel.
 
+**The hook, in more detail**
+- **Three hooks at once:** what is *said* (the rule), what is *seen* (the rule happening, big motion in frame 1)
+  and what is *written* (the caption). They should agree, and the picture must make sense with the sound off.
+- **Open a loop in the first sentence** and don't close it until the end. "Except me." is a loop: why not you?
+- **No warm-up.** No "Hi, my name is..." before the rule. The name comes after the hook.
+- **Lead with the strangest part.** Ask "what is the single most puzzling thing in this story?" and put it first.
+
+**Keep them watching: "but" and "therefore"**
+Every beat should connect to the next with "but" or "therefore", never "and then". "And then" is a list; "but" is
+a new problem; "therefore" is a choice the hero makes. If two beats in a row are "and then", cut or merge one.
+
 ## 5. Why it works
 
 Shorts get pushed when people stay instead of swiping and watch to the end (or again). First 2.5 s: the rule and
@@ -176,3 +187,42 @@ Then give the user just the title and the script text, and ask if they want it m
 - [ ] Word count within 5% of the budget.
 - [ ] Loophole planted and paid off. Last line is a callback, not a moral.
 - [ ] Kid-safe, original names, no real brands or creator names.
+- [ ] One callback gag planted in the first third and paid off in the last 20% (section 10).
+
+## 10. Filling in the user's blanks (and the callback gag)
+
+Often the user writes the story in their own words and leaves gaps: missing in-between lines, a "...", a note
+like "(something happens here)", or they just say "fill in the blanks". Do this:
+
+1. **Their words stay.** Keep every line they wrote, word for word (tidy capitals and punctuation only). Fill only
+   the gaps. Never rewrite a line they wrote to make your addition fit.
+2. **Match their voice.** Short, plain sentences. Specific, slightly silly details said with a straight face
+   ("even the books I don't read", "a switch right on his butt"). Kid logic, not grown-up jokes.
+3. **Each filler line does a job:** it moves the story forward ("but" or "therefore"), shows a picture the engine
+   can make, or plants something for later. A line that does none of these gets cut.
+4. **Plant one callback gag. Pay it off near the end.** This is the user's signature, so every filled-in script
+   gets one (two at most).
+5. **Show what you added.** Put added lines in *italics* or [brackets] when you show the script, and name the
+   gag in one line: "Gag: X, planted at line N, pays off at line M." Then ask for their okay.
+
+**How the callback gag works**
+- **The plant** is a throwaway detail in the first third, usually inside a world-building example. It should
+  get a small laugh on its own and look unimportant. Give it a picture, so the payoff can show the same picture.
+- **Let it be forgotten.** At least 40% of the video between plant and payoff. Too soon and it's just a repeat.
+- **The payoff** is in the last 20%, often the very last line. It brings the detail back **changed**: it solves
+  the problem, proves who is real, flips its meaning, or is the one thing that didn't change. Same words or same
+  picture, so viewers recognise it, but a new meaning.
+- **Rule of three works:** mention it once, bring it back once in the middle (small), then pay it off big.
+- **Never explain it.** Show it and stop. If it needs a sentence of explanation, pick a different gag.
+
+**Patterns from this channel's own scripts (copy the shape, not the content)**
+| plant | payoff | kind |
+|---|---|---|
+| "One kid in my class is so tired he walks through walls." | last line: "Except my classmate. He's still stuck in the wall." | the gag is the last line |
+| "I did fifty squats." (staying awake) | "One last squat. I jumped." to reach the switch | the silly detail wins the climax |
+| "Two grannies fighting over one cat." | the cat sits by the real granny's stake and won't leave | the gag becomes a clue |
+| "Except me." (first line) | "Except me." with a new, darker meaning at the end | the hook line flips |
+| "Mom has a mole on her face." | the mole decides who is real | a detail becomes proof |
+
+**Quick test before showing it:** cover the payoff line and read the plant. Is it funny or odd on its own? Now
+read the payoff. Would someone who skipped the middle still get a "wait, that again!" feeling? If yes, keep it.

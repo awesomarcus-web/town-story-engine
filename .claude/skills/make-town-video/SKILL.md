@@ -16,6 +16,9 @@ If `settings.json` is missing or a command says something isn't installed, use t
 
 - **They pasted a script:** use it word for word. Only change it if they ask. If a line names something the engine
   can't show (see step 3), tell them which line and suggest a small rewording.
+- **They pasted a script with gaps** (missing in-between lines, "...", notes like "(something here)", or they say
+  "fill in the blanks"): fill only the gaps with `town-story-scripts` section 10. Keep their lines word for word,
+  plant one callback gag early that pays off near the end, and mark what you added so they can see it.
 - **They gave an idea:** write the script with the `town-story-scripts` skill. Show them the script (just the text,
   plus the title) and ask "Want me to make this, or change anything?" Wait for a yes.
 - **They have nothing:** use `town-story-scripts` to pitch 3 ideas and let them pick.
