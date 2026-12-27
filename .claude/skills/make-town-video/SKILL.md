@@ -62,6 +62,22 @@ Uses the voice in settings.json (free Microsoft voice by default; falls back to 
 `--target` is the length they wanted. If the user recorded their own voice, put it at
 `bounce/clips/<name>/audio/vo_raw.mp3` first; it always wins. `--redo` makes a fresh voice after a script change.
 
+## 4b. Sound effects
+
+Footsteps, landings, doors and whooshes come from `assets/sfx/` by themselves. For special sounds (a monster roar, a
+giant's stomp, something forming or being eaten), go in this order and stop at the first that fits:
+
+1. **What is already here:** `assets/sfx/` and sounds made for earlier videos.
+2. **ElevenLabs' ready-made library** (elevenlabs.io/sound-effects, or the Explore tab in their app). ElevenLabs lists
+   these as free downloads. The first time, compare the credit count before and after one download.
+3. **Make a new one with ElevenLabs**, only when nothing in the library fits. This uses credits, the same ones the
+   narration uses, so check what is left first. Write "no music" in the description, and reuse the result.
+
+- Using ElevenLabs sounds in videos that earn money needs a paid ElevenLabs plan. On the free plan, stay with step 1.
+- Their terms don't allow passing the sounds on as loose files. Keep them in the video's own folder, which is not
+  uploaded, and never add them to `assets/sfx/` or to GitHub.
+- The voice always stays louder than the effects. You can't hear them, so ask the user to listen.
+
 ## 5. Check and fix (repeat until 0 problems)
 
 ```
