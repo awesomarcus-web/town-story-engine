@@ -417,6 +417,13 @@ inside a wall or counter). Then:
   duration and an audio stream.
 - You cannot hear the audio: say so, and list what was placed.
 
+### Bodies, seats and cars (review 2026-12-31): apply to every video
+
+`check` finds actors inside each other, but not every arm through a seat or sleeve through a neighbour. Go through the
+table in `.claude/skills/make-town-video/SKILL.md` section 5b on stills from the camera and from the side: sitting,
+passing through things, neighbours' arms and heads, seat belts, a driver in every vehicle, scared faces in scary
+scenes, lifeless people that don't wave, signs at the roadside, nothing between the camera and the face.
+
 ## 6. Assets added for this pipeline
 
 | path | what |
