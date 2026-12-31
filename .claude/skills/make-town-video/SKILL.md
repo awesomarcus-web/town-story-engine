@@ -87,13 +87,20 @@ The same mistakes kept coming back, so look for them by name. Draw one still fro
 | Faces | People in danger look scared. Nobody smiles in a scary scene. One scared character stays scared until it is over. |
 | Dead or "taken" people | Lifeless: sitting against something, head down, dried out, still. Never see-through, never waving, unless the script says ghost. |
 | Signs | On the side of the road, facing the driver, never in the middle. Signs must match the words (same price, same number). |
+| Wheels | They turn only when the car moves, at the speed of the road. Parked = still. Sliding = locked. A skid is one sideways drift, not a spin. |
+| Things in a hand | The object lies in an open palm (palm up) or inside a closed grip. It never floats in front of the fingers. |
+| Weather | If it rains on a trip, it rains in every shot of that trip, inside views and outside views. |
 | Holes in the shot | No tree, wall, roof or seat between the camera and the person who matters. |
 
 If one of these is wrong, fix it before drawing the whole video. When the user reports a new mistake of this kind,
 fix it and add a row here.
 
-**Scares:** let the picture hold still first, then one sudden change (a head lifts, a mirror flicks back) with a sound
-on that exact picture. First person ("through her eyes") works well for this. Leave a short silence before it.
+**Scares**, in this order:
+1. Show a scared face first. People look where faces look.
+2. Hush: music off, nothing moves for about a second.
+3. False relief: the danger seems gone, the person relaxes, or we look at the wrong place.
+4. One sudden change, big and close (2-3 pictures), with the loud sound on that exact picture.
+5. Cut to the reaction. Two or three strong scares in a video, not ten. First person works well for this.
 
 **Voice:** never squeeze a recorded voice more than about 1.1x or cut pauses down to nothing: it sounds like a
 stutter. Record it again at a quicker pace instead. Listen-check on a phone: music must be heard without bass.
