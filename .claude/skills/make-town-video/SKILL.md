@@ -72,6 +72,32 @@ Fix **every** problem it lists in plan.json, then run it again. What the tags me
 STORY_PIPELINE section 5 (PICTURE, BACK, BLOCK, INSIDE, EDGE, TINY, CLIP, HOOK). Typical fixes: turn people to face
 the camera, move them apart, give a shot a different `az` or size, fewer extras (`life`).
 
+## 5b. The body check (do this on every scene; `check` can't see all of it)
+
+The same mistakes kept coming back, so look for them by name. Draw one still from the camera AND one from the
+**side** for every scene where somebody sits, holds, reaches or stands close to somebody else.
+
+| look for | rule |
+|---|---|
+| Sitting | Hips on top of the seat, back in front of the backrest, legs forward. Nothing sinks into the cushion. To look behind them, a seated person turns the waist and head, not the whole body. |
+| Passing through things | No arm, leg or body goes through a seat, door, table or belt. To buckle or place something on a seat, sit next to it or stand outside the open door and lean in. |
+| Side by side | Arms, sleeves, hair and heads never overlap a neighbour. Elbows in, hands in the lap, a clear gap between shoulders. |
+| Seat belts | Every living person in a moving car wears one. Ghosts, creatures and empty seats don't. |
+| Driving | Every moving bus, car or jeepney has a visible driver, unless the missing driver IS the scare. |
+| Faces | People in danger look scared. Nobody smiles in a scary scene. One scared character stays scared until it is over. |
+| Dead or "taken" people | Lifeless: sitting against something, head down, dried out, still. Never see-through, never waving, unless the script says ghost. |
+| Signs | On the side of the road, facing the driver, never in the middle. Signs must match the words (same price, same number). |
+| Holes in the shot | No tree, wall, roof or seat between the camera and the person who matters. |
+
+If one of these is wrong, fix it before drawing the whole video. When the user reports a new mistake of this kind,
+fix it and add a row here.
+
+**Scares:** let the picture hold still first, then one sudden change (a head lifts, a mirror flicks back) with a sound
+on that exact picture. First person ("through her eyes") works well for this. Leave a short silence before it.
+
+**Voice:** never squeeze a recorded voice more than about 1.1x or cut pauses down to nothing: it sounds like a
+stutter. Record it again at a quicker pace instead. Listen-check on a phone: music must be heard without bass.
+
 ## 6. Preview and look
 
 Tell the user: "Making a quick preview so I can check how it looks (a minute or two)."
@@ -82,7 +108,7 @@ python make_video.py preview <name>
 
 Then **look at the contact sheets yourself**: `bounce/clips/<name>/sheet_01.jpg`, `sheet_02.jpg`, ... (one row = a
 few seconds). Check: the right place for each line, faces visible, nobody tiny or cut off, no camera inside a wall,
-the hook moves. Fix what's wrong in plan.json, then check + preview again. One or two rounds is normal.
+the hook moves, and everything in the 5b table. Fix what's wrong in plan.json, then check + preview again. One or two rounds is normal.
 
 You can offer the preview to the user too: `bounce/clips/<name>/out.mp4` (small, quick quality).
 
